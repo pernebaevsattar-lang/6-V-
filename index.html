@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6 «В» сынып</title>
+<meta name="description" content="6 «В» сыныбының фотоальбомы">
+<meta name="theme-color" content="#0b2a3a">
+<style>
+:root{
+  --bg:#0b2a3a;
+  --bg2:#103a4f;
+  --card:#ffffff;
+  --accent:#e0b44c;
+  --teal:#3fb8c9;
+  --text:#f4f8fa;
+  --muted:#a9c3cf;
+  --radius:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%) fixed;
+  color:var(--text);
+  line-height:1.4;
+  min-height:100vh;
+}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px}
+
+/* top */
+.top{
+  text-align:center;
+  padding:44px 16px 20px;
+}
+.top .badge{
+  display:inline-block;
+  padding:6px 16px;
+  border:1px solid var(--accent);
+  color:var(--accent);
+  border-radius:999px;
+  font-size:.85rem;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+}
+.top h1{
+  margin-top:14px;
+  font-size:clamp(1.9rem,7vw,3rem);
+  font-weight:800;
+  letter-spacing:.01em;
+}
+.orn{
+  display:flex;align-items:center;justify-content:center;gap:12px;
+  margin:18px auto 0;max-width:320px;
+}
+.orn i{flex:1;height:2px;background:linear-gradient(90deg,transparent,var(--accent))}
+.orn i:last-child{background:linear-gradient(270deg,transparent,var(--accent))}
+.orn b{width:10px;height:10px;background:var(--accent);transform:rotate(45deg);display:block}
+
+/* blocks */
+.block{padding:34px 0 8px}
+.block h2{
+  text-align:center;
+  font-size:clamp(1.3rem,5.2vw,2rem);
+  font-weight:700;
+  margin-bottom:16px;
+  padding:0 8px;
+}
+.block h2::after{
+  content:"";display:block;width:56px;height:3px;border-radius:3px;
+  background:var(--teal);margin:10px auto 0;
+}
+figure{
+  background:var(--card);
+  padding:8px;
+  border-radius:var(--radius);
+  box-shadow:0 10px 30px rgba(0,0,0,.35);
+}
+figure img{
+  display:block;width:100%;height:auto;
+  border-radius:calc(var(--radius) - 8px);
+  background:#cfe3ea;
+}
+
+/* divider */
+.divider{
+  margin:46px auto 0;
+  display:flex;align-items:center;gap:12px;
+}
+.divider span{
+  flex:1;height:0;
+  border-top:2px dashed rgba(224,180,76,.7);
+}
+.divider b{width:10px;height:10px;background:var(--accent);transform:rotate(45deg);display:block}
+
+/* teacher */
+.teacher{text-align:center;padding-bottom:20px}
+.teacher figure{
+  display:inline-block;
+  width:min(300px,78vw);
+  padding:8px;
+  border-radius:50% / 40%;
+  border-radius:var(--radius);
+}
+.teacher figure img{aspect-ratio:1/1;object-fit:cover}
+
+footer{
+  text-align:center;color:var(--muted);
+  font-size:.9rem;padding:34px 16px 44px;
+}
+
+/* light reveal (cheap, GPU only) */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+}
+@media (min-width:700px){
+  .block{padding-top:48px}
+  figure{padding:12px}
+}
+
+/* protection: no select / drag / long-press save */
+html,body,figure,img{
+  -webkit-user-select:none;-moz-user-select:none;user-select:none;
+  -webkit-touch-callout:none;
+  -webkit-tap-highlight-color:transparent;
+}
+figure img{
+  -webkit-user-drag:none;
+  pointer-events:none;
+}
+
+/* protection v2: overlay over photos, no highlight, no print */
+figure{position:relative}
+figure::after{content:"";position:absolute;inset:0;border-radius:inherit;background:transparent;z-index:2}
+::selection{background:transparent;color:inherit}
+::-moz-selection{background:transparent;color:inherit}
+@media print{body{display:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <span class="badge">Фотоальбом</span>
+  <h1>6 «В» сынып</h1>
+  <div class="orn"><i></i><b></b><i></i></div>
+</header>
+
+<main class="wrap">
+
+  <section class="block rv">
+    <h2>Ескі теңгенің түріне реакция</h2>
+    <figure>
+      <img draggable="false" src="foto1.jpg" width="1600" height="900" alt="Оқушылар ескі теңгенің түріне қарап жатыр" decoding="async" fetchpriority="high">
+    </figure>
+  </section>
+
+  <section class="block rv">
+    <h2>Қыздар мен ұлдар</h2>
+    <figure>
+      <img draggable="false" src="foto2.jpg" width="1600" height="900" alt="Қыздар мен ұлдар бірге кинотеатрда" loading="lazy" decoding="async">
+    </figure>
+  </section>
+
+  <section class="block rv">
+    <h2>Марапаттау Рәсімі фотосессия</h2>
+    <figure>
+      <img draggable="false" src="foto3.jpg" width="1280" height="720" alt="Марапаттау рәсімі, оқушылар дипломдармен" loading="lazy" decoding="async">
+    </figure>
+  </section>
+
+  <div class="divider rv" aria-hidden="true"><span></span><b></b><span></span></div>
+
+  <section class="block teacher rv">
+    <h2>Сынып Жетекшісі</h2>
+    <figure>
+      <img draggable="false" src="foto4.jpg" width="313" height="313" alt="Сынып жетекшісі" loading="lazy" decoding="async">
+    </figure>
+  </section>
+
+</main>
+
+<footer>6 «В» сынып · 2026</footer>
+
+<script>
+document.addEventListener('keydown',function(e){
+  var k=(e.key||'').toLowerCase();
+  if((e.ctrlKey||e.metaKey)&&(k==='a'||k==='c'||k==='s'||k==='u'||k==='p'||k==='x')){e.preventDefault();}
+  if(e.key==='F12'||e.key==='PrintScreen'){e.preventDefault();}
+});
+document.addEventListener('copy',function(e){e.preventDefault()});
+document.addEventListener('cut',function(e){e.preventDefault()});
+
+document.addEventListener('contextmenu',function(e){e.preventDefault()});
+document.addEventListener('dragstart',function(e){e.preventDefault()});
+document.addEventListener('selectstart',function(e){e.preventDefault()});
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){
+    for(var i=0;i<els.length;i++)els[i].classList.add('in');
+    return;
+  }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+    });
+  },{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
